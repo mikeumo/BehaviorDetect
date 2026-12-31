@@ -1,0 +1,29 @@
+Package: BehaviorDetect
+Type: Package
+Title: Detection of Specific Behaviors Based on 3D Body Part Tracks
+Version: 0.1.1
+Authors@R: c(
+    person(
+      "Mikhail", "Umorin",
+      email = "mikeumo@gmail.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: The package detects and counts frames with specific poses or 
+             sequences of poses that are identified from 3D coordinates of the 
+             body parts of the animal. Plotting facilities as well
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports: stringi,
+          stringr,
+          pracma,
+          kSamples,
+          goftest,
+          plot.matrix,
+          foreign,
+          readxl,
+          lattice,
+          scatterplot3d
+Suggests: av
+Config/roxygen2/version: 8.0.0
